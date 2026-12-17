@@ -51,3 +51,6 @@ Abre la pestaña **Crear contenido**, completa tu actividad, público, plataform
 ## Alcance de esta versión
 
 La skill original de `jarvis/` describe flujos para Claude, pero no es una aplicación ejecutable ni puede proporcionar por sí sola voz, memoria o acceso a herramientas. Este prototipo añade chat de escritorio local, ficha personal, generador de contenido y presentaciones; no lee correo, calendario ni otros archivos, no ejecuta comandos y no trabaja en segundo plano.
+
+
+
